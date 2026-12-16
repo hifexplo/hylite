@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+title: "hylite: An open-source toolbox for spectral geology"
+message: "If you use this software, please cite it using the metadata from this file and the preferred-citation paper."
+type: software
+authors:
+  - family-names: "Thiele"
+    given-names: "Samuel T."
+    affiliation: "Helmholtz-Zentrum Dresden-Rossendorf (HZDR), Helmholtz Institute Freiberg for Resource Technology"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Lorenz"
+    given-names: "Sandra"
+    affiliation: "Helmholtz-Zentrum Dresden-Rossendorf (HZDR), Helmholtz Institute Freiberg for Resource Technology"
+  - family-names: "Gloaguen"
+    given-names: "Richard"
+    affiliation: "Helmholtz-Zentrum Dresden-Rossendorf (HZDR), Helmholtz Institute Freiberg for Resource Technology"
+version: "1.41"
+date-released: "2026-08-01"
+license: MIT
+repository-code: "https://github.com/hifexplo/hylite"
+url: "https://hifexplo.github.io/hylite/hylite.html"
+abstract: >-
+  hylite is an open-source Python toolbox for spectral geology that loads,
+  preprocesses, analyzes, and visualizes hyperspectral data across multiple
+  scales, fusing 2D imagery with 3D point clouds into radiometrically and
+  topographically corrected hyperclouds.
+keywords:
+  - hyperspectral imaging
+  - spectral geology
+  - remote sensing
+  - point clouds
+  - hyperclouds
+  - mineral mapping
+  - python
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Thiele"
+      given-names: "Samuel T."
+    - family-names: "Lorenz"
+      given-names: "Sandra"
+    - family-names: "Kirsch"
+      given-names: "Moritz"
+    - family-names: "Cecilia Contreras"
+      given-names: "I."
+    - family-names: "Tusa"
+      given-names: "Laura"
+    - family-names: "Herrmann"
+      given-names: "Erik"
+    - family-names: "Möckel"
+      given-names: "Robert"
+    - family-names: "Gloaguen"
+      given-names: "Richard"
+  doi: "10.1016/j.oregeorev.2021.104252"
+  journal: "Ore Geology Reviews"
+  title: "Multi-scale, multi-sensor data integration for automated 3-D geological mapping"
+  year: 2021
+  volume: 136
+  start: 104252

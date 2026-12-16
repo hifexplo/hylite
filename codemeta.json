@@ -1,0 +1,72 @@
+{
+    "@context": "https://w3id.org/codemeta/3.0",
+    "@type": "SoftwareSourceCode",
+    "name": "hylite",
+    "version": "1.41",
+    "description": "An open-source Python toolbox for spectral geology that processes, analyzes, and visualizes hyperspectral data across multiple scales, fusing 2D imagery with 3D point clouds into radiometrically and topographically corrected hyperclouds.",
+    "license": "https://spdx.org/licenses/MIT",
+    "codeRepository": "https://github.com/hifexplo/hylite",
+    "issueTracker": "https://github.com/hifexplo/hylite/issues",
+    "url": "https://hifexplo.github.io/hylite/hylite.html",
+    "programmingLanguage": [
+      {
+        "@type": "ComputerLanguage",
+        "name": "Python"
+      }
+    ],
+    "operatingSystem": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "applicationCategory": "Earth Sciences / Spectral Geology",
+    "keywords": [
+      "hyperspectral imaging",
+      "spectral geology",
+      "remote sensing",
+      "3D point clouds",
+      "hyperclouds",
+      "mineral mapping"
+    ],
+    "author": [
+      {
+        "@type": "Person",
+        "givenName": "Samuel T.",
+        "familyName": "Thiele",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Helmholtz-Zentrum Dresden-Rossendorf (HZDR), Helmholtz Institute Freiberg for Resource Technology"
+        }
+      },
+      {
+        "@type": "Person",
+        "givenName": "Sandra",
+        "familyName": "Lorenz",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Helmholtz-Zentrum Dresden-Rossendorf (HZDR), Helmholtz Institute Freiberg for Resource Technology"
+        }
+      }
+    ],
+    "referencePublication": [
+      {
+        "@type": "ScholarlyArticle",
+        "name": "Multi-scale, multi-sensor data integration for automated 3-D geological mapping",
+        "identifier": "https://doi.org/10.1016/j.oregeorev.2021.104252",
+        "datePublished": "2021"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "A novel and open-source illumination correction for hyperspectral digital outcrop models",
+        "identifier": "https://doi.org/10.1109/TGRS.2021.3098725",
+        "datePublished": "2021"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "Mineralogical Mapping with Accurately Corrected Shortwave Infrared Hyperspectral Data Acquired Obliquely from UAVs",
+        "identifier": "https://doi.org/10.3390/rs14010005",
+        "datePublished": "2022"
+      }
+    ]
+  }
+  
